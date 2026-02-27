@@ -27,4 +27,4 @@ I’m currently taking on small projects. If you’ve got an idea or a site that
 * **Status:** Available for freelance work.
 
 ---
-*Based in [Your City], usually found at the intersection of design and code.*
+*Based in Dundee, usually found at the intersection of design and code.*
