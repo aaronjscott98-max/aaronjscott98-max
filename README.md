@@ -1,30 +1,36 @@
 # Hi, I'm Aaron James Scott 👋
 
-I’m a Web Design & Development graduate with a real focus on UI/UX. I love the creative side of design, but I’m just as happy getting stuck into the HTML, CSS, and JavaScript to make sure everything works properly.
+I'm a Web Design & Development graduate with a particular interest in UI/UX design and front-end development.
 
-I don’t just design interfaces; I build them. 
-
----
-
-### 🌐 See my work
-The best place to see what I’m about is over on my portfolio: 
-[My Portfolio](https://aaronjscott.co.uk/)
+I enjoy both the design and development sides of a project. I like working out how something should look and function, then getting into the HTML, CSS and JavaScript to actually build it.
 
 ---
 
-### 🛠️ What I do
-**UI/UX Design:** Crafting clean, user-focused interfaces (Figma is my go-to).
-* **Frontend Dev:** Bringing designs to life with clean, responsive code.
-* **Currently Learning:** I'm currently expanding my coding skills by diving into **React** for more complex web apps and **Python** for back-end development.
+### 🌐 My Portfolio
+
+I've put together a portfolio showcasing some of the projects I've worked on, including both design work and web development.
+
+[Have a look at my portfolio](https://aaronjscott.co.uk/)
+
+---
+
+### 🛠️ What I Do
+
+- **UI/UX Design:** I use Figma for wireframes, prototypes and exploring different design ideas.
+- **Front-end Development:** I work with HTML, CSS and JavaScript to build responsive websites.
+- **Currently Learning:** I'm exploring React and continuing to build on my Python skills, particularly for back-end development.
 
 ---
 
 ### 💼 Freelance
-I’m currently taking on small projects. If you’ve got an idea or a site that needs a bit of a polish, feel free to give me a shout. I’m always up for a chat about design or frontend work.
 
-### 📫 Get in touch
-* **Email:** [aaron.j.scott98@gmail.com]
-* **Status:** Available for freelance work.
+I'm currently open to taking on smaller web design and development projects. Whether it's building something from scratch or making improvements to an existing website, I'm happy to have a chat about it.
+
+### 📫 Get in Touch
+
+- **Email:** [aaron.j.scott98@gmail.com](mailto:aaron.j.scott98@gmail.com)
+- **Availability:** Open to freelance projects.
 
 ---
-*Based in Dundee, usually found at the intersection of design and code.*
+
+*Based in Dundee, Scotland.*
